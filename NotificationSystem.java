@@ -1,6 +1,5 @@
 sealed interface Notification permits EmailNotification, SmsNotification, PushNotification {
 }
-
 record EmailNotification(String email, String subject, String message) implements Notification {
     public EmailNotification {
 

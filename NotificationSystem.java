@@ -1,5 +1,6 @@
 sealed interface Notification permits EmailNotification, SmsNotification, PushNotification {
 }
+
 record EmailNotification(String email, String subject, String message) implements Notification {
     public EmailNotification {
 
@@ -31,14 +32,14 @@ public class NotificationSystem {
 
     public static void main(String[] args) {
         Notification[] notifications = new Notification[] {
-            new EmailNotification("alumno1@universidad.com", "Calificaciones", "Ya estan listas tus notas"),
+            new EmailNotification("urieltapia@gmail.com", "Calificaciones", "Ya estan listas tus notas"),
             new SmsNotification("5512345678", "Tu codigo de verificacion es 9988"),
             new PushNotification("tokenXYZ123", "Nueva publicacion en el foro"),
-            new EmailNotification("alumno2@universidad.com", "Aviso", "Mañana no hay clases"),
-            new EmailNotification("profesor@universidad.com", "Tarea", "Subir entregable antes de las 11"),
+            new EmailNotification("alumnocursoJava@gmail.com", "Aviso", "Mañana no hay clases"),
+            new EmailNotification("profesor@Java.com", "Tarea", "Subir entregable antes de las 11"),
             new SmsNotification("5587654321", "Alerta de inicio de sesion"),
             new PushNotification("tokenABC789", "Alguien te envio un mensaje"),
-            new EmailNotification("admin@universidad.com", "Pago", "Recordatorio de mensualidad")
+            new EmailNotification("uriel@gmail.com", "Pago", "Recordatorio de mensualidad")
         };
 
         int contadorCorreos = 0;
